@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Fasika Misganaw - Frontend Web Developer Portfolio">
+    <title>Portfolio | Fasika Misganaw</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+   
+</head>
+
+<body>
+
+<header>
+    <a class="logo" href="#hero"><span>F</span>asika</a>
+    <nav>
+        <ul>
+            <li><a href="#profile">About</a></li>
+            <li><a href="#project">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero" id="hero">
+    <div class="inner-header">
+        <div class="main">
+            <h2>Welcome to my portfolio<br><span>Fasika Misganaw</span></h2>
+            <h3>Frontend Web Developer</h3>
+            <button onclick="window.location.href = '#profile';" class="main-btn">Who am I?</button>
+            <div style="margin-top: 20px; font-size: 1.5rem; display: flex; gap: 15px; justify-content: center;">
+                <a href="https://github.com/fasik0966" target="_blank" style="color: white;"><i class="fa-brands fa-github"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <svg class="waves" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none">
+        <defs><path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" /></defs>
+        <g class="parallax">
+            <use href="#gentle-wave" x="48" y="0" fill="rgba(18, 14, 14, 0.7)" />
+            <use href="#gentle-wave" x="48" y="3" fill="rgba(18, 116, 91, 0.5)" />
+            <use href="#gentle-wave" x="48" y="5" fill="var(--bg-dark)" />
+        </g>
+    </svg>
+</div>
+
+<button onclick="topFunction()" id="myBtn" title="Go to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<section id="profile">
+    <h2 class="reveal"><i class="fa-solid fa-user"></i> ABOUT ME</h2>
+    <div class="about-profile reveal">
+        <div class="text-profile">
+            <p>I'm a student and developer with a strong focus on frontend development. Skilled in HTML, CSS, JavaScript, Java, and C++, I combines technical knowledge with a passion for building clean, responsive, and user-friendly web experiences.</p>
+            <p>I have hands-on experience developing websites and enjoys turning ideas into functional and visually appealing products. I'm driven by continuous learning, self-improvement, and mastering my craft in modern web development.</p>
+             <p>With a problem-solving mindset and attention to detail, I aims to grow into a highly skilled developer capable of delivering impactful digital solutions</p><br>
+            <a class="cv_button" href="#">Download CV</a>
+        </div>
+        <div id="img">
+            <img src="images/image copy.png">
+        </div>
+    </div>
+
+    <h2 class="reveal" style="margin-top: 80px;"><i class="fa-solid fa-book"></i> SKILLS</h2>
+    <div class="skills-content reveal">
+        <div class="card">
+            <h4><i class="fa-solid fa-code"></i> Languages</h4>
+            <div class="icon-skills">
+                <p><i class="fa-brands fa-html5" style="color: #E96227"></i> HTML5</p>
+                <p><i class="fa-brands fa-css3" style="color: #254BDE;"></i> CSS3</p>
+                <p><i class="fa-brands fa-js" style="color: #EFD81D;"></i> JavaScript</p>
+            </div>
+        </div>
+        <div class="card">
+            <h4><i class="fa-solid fa-gear"></i> Tools</h4>
+            <div class="icon-skills">
+                <p><i class="fa-brands fa-github"></i> GitHub</p>
+                <p><i class="fa-solid fa-terminal"></i> VS Code</p>
+                <p><i class="fa-solid fa-laptop-code"></i> Git</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="project">
+    <h2 class="reveal"><i class="fa-solid fa-laptop"></i> WORK</h2>
+    <div class="projects-grid reveal">
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-img">
+                <img src="images/image copy 2.png">
+            </div>
+            <div class="project-info">
+                <p class="project-text">Calendar App</p>
+                <strong class="project-title">
+                    <span class="icon-span">
+                        <i class="fa-brands fa-html5" style="color: #E96227"></i> 
+                        <i class="fa-brands fa-css3" style="color: #254BDE;"></i> 
+                        <i class="fa-brands fa-js" style="color: #EFD81D;"></i>
+                    </span>
+                    <a class="link-project" href="#">VISIT</a>
+                </strong>
+            </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-img">
+                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&h=400&fit=crop" alt="Project">
+            </div>
+            <div class="project-info">
+                <p class="project-text">E-Commerce Landing</p>
+                <strong class="project-title">
+                    <span class="icon-span">
+                        <i class="fa-brands fa-html5" style="color: #E96227"></i> 
+                        <i class="fa-brands fa-css3" style="color: #254BDE;"></i>
+                    </span>
+                    <a class="link-project" href="#">VISIT</a>
+                </strong>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="reveal"><i class="fa-solid fa-envelope"></i> CONTACT ME</h2>
+    <div class="contact-box reveal">
+        <div class="contact-info">
+            <h3 style="color: var(--accent-green); margin-bottom: 1rem;">Let's Connect</h3>
+            <p style="margin-bottom: 1rem; color: var(--text-dim);">Feel free to reach out for collaborations or just a friendly hello.</p>
+           
+        </div>
+        <div class="app-form">
+            <div class="app-form-group">
+                NAME:<input class="app-form-control" placeholder="fasika">
+            </div>
+            <div class="app-form-group">
+                EMAIL:<input class="app-form-control" placeholder="fasik@gmail.com">
+            </div>
+            <div class="app-form-group message">
+                message:<input class="app-form-control" placeholder="MESSAGE*">
+            </div>
+            <div class="app-form-group message">
+                phone:<input class="app-form-control" placeholder="+2519 xx xx xx xx">
+            </div>
+            <button class="app-form-button">SEND MESSAGE</button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>© 2026 Created by <span style="color:var(--accent-green)">Fasika Misganaw</span> | All rights reserved</p>
+    <div style="margin-top: 1rem; display:flex; justify-content:center; gap: 20px; font-size: 1.2rem;">
+        <a href="https://github.com/fasik0966" target="_blank" style="color:var(--text-dim)"><i class="fa-brands fa-github"></i></a>
+        <a href="#" style="color:var(--text-dim)"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+</footer>
+
+<script defer src="scroll.js"></script>
+
+</body>
+</html>
